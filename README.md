@@ -1,7 +1,5 @@
 # HRiSwin-UNETR
 
-## Paper
-
 HRiSwin-UNETR: A CNN-Swin Transformer Hybrid Model with Gated Residual Skip Fusion for 3D Pelvic MRI Segmentation
 
 ## Overview
